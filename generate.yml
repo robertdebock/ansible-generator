@@ -130,6 +130,8 @@
         - source: pull_request_template.md
           dest: .github/pull_request_template.md
           when_flag: "{{ generate_github_settings }}"
+        - source: gitattributes
+          dest: .gitattributes
         - source: requirements.txt
           dest: requirements.txt
         - source: AGENTS.md
