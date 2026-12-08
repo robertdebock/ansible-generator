@@ -56,8 +56,8 @@ distribution_version_mapping:
       - latest
     "9":
       - latest
-    # There is no EL 10 container image yet, so EL 10 is not tested.
-    "10": []
+    "10":
+      - "10"
   Fedora:
     all:
       - latest
@@ -79,6 +79,9 @@ distribution_version_mapping:
       - latest
     jammy:
       - jammy
+    # Ubuntu 26.04 is opt-in (not part of "all" yet).
+    resolute:
+      - resolute
 
 # To schedule CI on different days of the month, this is a map that relates a letter to a day of the month.
 letter_day_mapping:
