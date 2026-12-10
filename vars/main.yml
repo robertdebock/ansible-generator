@@ -45,12 +45,12 @@ distribution_version_mapping:
       - latest
   Debian:
     all:
-      - latest  # 13 (trixie)
-      - bookworm  # 12
+      - "13"  # trixie
+      - "12"  # bookworm
     trixie:
-      - latest
+      - "13"
     bookworm:
-      - bookworm
+      - "12"
   EL:
     all:
       - "10"
@@ -74,15 +74,15 @@ distribution_version_mapping:
       - rawhide
   Ubuntu:
     all:
-      - latest  # 24
-      - jammy  # 22
+      - "24.04"  # noble
+      - "22.04"  # jammy
     noble:
-      - latest
+      - "24.04"
     jammy:
-      - jammy
+      - "22.04"
     # Ubuntu 26.04 is opt-in (not part of "all" yet).
     resolute:
-      - resolute
+      - "26.04"
 
 # To schedule CI on different days of the month, this is a map that relates a letter to a day of the month.
 letter_day_mapping:
