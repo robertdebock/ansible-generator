@@ -74,13 +74,13 @@ distribution_version_mapping:
       - rawhide
   Ubuntu:
     all:
+      - "26.04"  # resolute
       - "24.04"  # noble
       - "22.04"  # jammy
     noble:
       - "24.04"
     jammy:
       - "22.04"
-    # Ubuntu 26.04 is opt-in (not part of "all" yet).
     resolute:
       - "26.04"
 
