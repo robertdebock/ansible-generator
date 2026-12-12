@@ -72,6 +72,15 @@ distribution_version_mapping:
       - latest
     "46":
       - rawhide
+  # Both: Tumbleweed (rolling, image tag latest) and Leap (fixed release, image tag 16.1).
+  opensuse:
+    all:
+      - latest  # Tumbleweed
+      - "16.1"  # Leap
+    Tumbleweed:
+      - latest
+    "16.1":
+      - "16.1"
   Ubuntu:
     all:
       - "26.04"  # resolute
