@@ -11,7 +11,7 @@ default_python_version:
 platform_image_mapping:
   Alpine: alpine
   Amazon: amazonlinux
-  Archlinux: archlinux
+  ArchLinux: archlinux
   Debian: debian
   EL: enterpriselinux
   Fedora: fedora
@@ -40,7 +40,7 @@ distribution_version_mapping:
       - latest
     Candidate:
       - latest
-  Archlinux:
+  ArchLinux:
     all:
       - latest
   Debian:
